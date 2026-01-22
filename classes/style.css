@@ -1,0 +1,17 @@
+*{
+    margin: 10px;
+    padding: 10px;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.colorfont{
+     color: rgb(166, 73, 73);
+     font-weight: bolder;
+     text-align: center;
+}
+h2{
+    background-color: coral;
+    
+}

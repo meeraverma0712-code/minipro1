@@ -1,0 +1,30 @@
+*{
+    margin:0%;
+    padding: 0%;    
+}
+body{
+    height: 100%;
+    width: 100%;
+    background-color:rgba(219, 218, 209, 0.9);
+}
+ main{
+    display: flex;
+}
+div{
+     height: 200px;
+    width: 200px;
+}
+
+#box1{
+   
+    background-color: rgb(73, 45, 10);
+    
+}
+#box2{
+    
+    background-color: rgb(111, 81, 44);
+}
+#box3{
+    
+    background-color: rgb(139, 124, 106);
+}
